@@ -1,0 +1,73 @@
+/* Gallery motion polish: lift, image depth, and a gentle caption reveal. */
+.local-gallery-card {
+  transform: translateY(0) scale(1);
+  transition:
+    transform 520ms cubic-bezier(.2, .75, .25, 1),
+    box-shadow 520ms cubic-bezier(.2, .75, .25, 1);
+  will-change: transform;
+}
+
+.local-gallery-card img {
+  transform: scale(1.001);
+  transition:
+    transform 850ms cubic-bezier(.18, .72, .22, 1),
+    filter 650ms ease;
+}
+
+.local-gallery-card:hover,
+.local-gallery-card:focus-visible {
+  transform: translateY(-8px) scale(1.012);
+  box-shadow: 0 24px 54px rgba(20, 53, 39, .24);
+}
+
+.local-gallery-card:hover img,
+.local-gallery-card:focus-visible img {
+  transform: scale(1.085);
+  filter: saturate(1.08) contrast(1.025);
+}
+
+.local-gallery-overlay {
+  background: linear-gradient(180deg, transparent 28%, rgba(5, 27, 19, .78) 100%);
+  opacity: .78;
+  transition: opacity 420ms ease, background 420ms ease;
+}
+
+.local-gallery-meta {
+  transform: translateY(12px);
+  opacity: .82;
+  transition: transform 420ms cubic-bezier(.2, .75, .25, 1), opacity 320ms ease;
+}
+
+.local-gallery-card:hover .local-gallery-overlay,
+.local-gallery-card:focus-visible .local-gallery-overlay {
+  opacity: 1;
+}
+
+.local-gallery-card:hover .local-gallery-meta,
+.local-gallery-card:focus-visible .local-gallery-meta {
+  transform: translateY(0);
+  opacity: 1;
+}
+
+.local-gallery-filter {
+  transition: transform 260ms cubic-bezier(.2, .75, .25, 1), box-shadow 260ms ease,
+    background-color 260ms ease, color 260ms ease;
+}
+
+.local-gallery-filter:hover,
+.local-gallery-filter:focus-visible {
+  transform: translateY(-2px);
+  box-shadow: 0 9px 22px rgba(18, 74, 53, .14);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .local-gallery-card,
+  .local-gallery-card img,
+  .local-gallery-overlay,
+  .local-gallery-meta,
+  .local-gallery-filter {
+    transition-duration: .01ms !important;
+    animation-duration: .01ms !important;
+    transform: none !important;
+  }
+}

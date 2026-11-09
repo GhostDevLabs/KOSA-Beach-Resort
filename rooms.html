@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f4f0e7" />
+    <meta
+      name="description"
+      content="Find your place by the sea at KO-SA Beach Resort. Explore nine sea-view, garden-view and Palm Side room types in Ampenyi, Ghana."
+    />
+    <title>Rooms by the Sea | KO-SA Beach Resort</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,400..800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="resort-theme.css" />
+    <link rel="stylesheet" href="navbar-spacing.css" />
+    <link rel="stylesheet" href="rooms-page.css" />
+    <link rel="stylesheet" href="footer-scroll.css" />
+  </head>
+  <body class="rooms-page">
+    <div class="topline">
+      <span>ELMINA · GHANA</span>
+      <span>BAREFOOT DAYS, THOUGHTFUL STAYS</span>
+      <a href="tel:+233244375432">Call us&nbsp; +233 24 437 5432</a>
+    </div>
+    <header class="header">
+      <a class="brand" href="index.html" aria-label="KO-SA Beach Resort home">
+        <img
+          class="brand-logo"
+          src="kosa_media/site/logo-tight.png"
+          alt="KO-SA Beach Resort"
+          width="128"
+          height="47"
+        />
+      </a>
+      <button
+        class="menu-toggle"
+        aria-label="Open navigation"
+        aria-expanded="false"
+      >
+        <span></span><span></span>
+      </button>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="index.html#about">The place</a>
+        <a href="rooms.html" aria-current="page">Rooms</a>
+        <a href="dining.html">Dining</a>
+        <a href="experiences.html">Experiences</a>
+        <a href="wellness.html">Wellness</a>
+        <a href="#book-direct">Contact</a>
+      </nav>
+      <a
+        class="book-button"
+        href="https://us2.cloudbeds.com/reservation/65CAqa"
+        target="_blank"
+        rel="noopener"
+        >Book your stay <span>↗</span></a
+      >
+    </header>
+
+    <main>
+      <section class="rooms-hero" aria-labelledby="rooms-title">
+        <img
+          src="kosa_media/rooms/00-cover.jpg"
+          alt="A peaceful, light-filled guest room at KO-SA."
+          width="912"
+          height="1136"
+          fetchpriority="high"
+        />
+        <div class="rooms-hero-shade"></div>
+        <div class="rooms-hero-copy">
+          <span class="eyebrow light"><span></span> STAY A WHILE · AMPENYI, GHANA</span>
+          <h1 id="rooms-title">Your place<br /><em>by the sea.</em></h1>
+          <p>
+            Every room at KO-SA was designed with one question in mind: what
+            does it feel like to truly rest? Light that comes from the ocean.
+            Air that carries the garden. Comfort that doesn’t announce itself;
+            it just surrounds you.
+          </p>
+          <a class="rooms-button" href="#room-list">Find your room <span>↓</span></a>
+        </div>
+        <span class="rooms-hero-note">A QUIETER KIND OF COAST · ELMINA, GHANA</span>
+      </section>
+
+      <section class="room-listing-section" id="room-list">
+        <div class="rooms-intro">
+          <div>
+            <span class="eyebrow"><span></span> FIND YOUR PLACE</span>
+            <h2>Nine room types.<br /><em>One easy rhythm.</em></h2>
+          </div>
+          <p>
+            Sea-view mornings, garden-facing calm, or the simple ease of a
+            Traveling Palm room. Find what feels right for your stay.
+          </p>
+        </div>
+        <div class="room-tools">
+          <div class="room-filters" role="group" aria-label="Filter rooms by view">
+            <button type="button" class="is-active" data-room-filter="all" aria-pressed="true">All <span>9</span></button>
+            <button type="button" data-room-filter="sea" aria-pressed="false">Sea View</button>
+            <button type="button" data-room-filter="garden" aria-pressed="false">Garden View</button>
+            <button type="button" data-room-filter="palm" aria-pressed="false">Palm Side</button>
+          </div>
+          <label class="room-search">
+            <span class="visually-hidden">Search rooms</span>
+            <span aria-hidden="true">⌕</span>
+            <input id="room-search" type="search" placeholder="Search rooms, beds, sea view…" autocomplete="off" />
+          </label>
+        </div>
+        <div class="room-result-count" role="status" aria-live="polite">
+          Showing <b id="room-visible-count">9</b> of 9 room types
+        </div>
+        <div class="rooms-grid" id="rooms-grid"></div>
+        <p class="rooms-availability-note">
+          Rates and availability can change by date. Availability notes shown
+          here are a snapshot; check live dates when booking. Rooms are priced
+          per room. Breakfast and spa treatments are extras you can add.
+        </p>
+      </section>
+
+      <section class="stay-includes">
+        <div class="stay-includes-intro">
+          <span class="eyebrow light"><span></span> IN EVERY STAY</span>
+          <h2>Included, at<br /><em>no extra cost.</em></h2>
+          <p>
+            Rooms are priced for the room. These thoughtful extras come with
+            it, for every guest. Breakfast and spa treatments are available to
+            add.
+          </p>
+        </div>
+        <div class="stay-includes-grid">
+          <article>
+            <span>01</span>
+            <h3>Complimentary 15-minute massage</h3>
+            <p>A short massage for every guest, included in your stay.</p>
+          </article>
+          <article>
+            <span>02</span>
+            <h3>Free Wi-Fi</h3>
+            <p>Stay in touch when you want to.</p>
+          </article>
+          <article>
+            <span>03</span>
+            <h3>Mini library</h3>
+            <p>Books in English, French, German and more to borrow.</p>
+          </article>
+          <article>
+            <span>04</span>
+            <h3>Family games</h3>
+            <p>Board games and family-friendly games for slow afternoons.</p>
+          </article>
+          <article>
+            <span>05</span>
+            <h3>Beach volleyball &amp; pétanque</h3>
+            <p>On the sand, whenever you like.</p>
+          </article>
+          <article>
+            <span>06</span>
+            <h3>Free daily activities</h3>
+            <p>A weekly programme of things to join, from yoga to drumming.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="book-direct" id="book-direct">
+        <div class="book-direct-copy">
+          <span class="eyebrow light"><span></span> BOOK DIRECT WITH KO-SA</span>
+          <h2>Book direct,<br /><em>and the best rate is yours.</em></h2>
+          <p>
+            Make your reservation with our team and look forward to an easy
+            arrival on the Ampenyi coast.
+          </p>
+        </div>
+        <div class="book-direct-details">
+          <a
+            class="rooms-button"
+            href="https://us2.cloudbeds.com/reservation/65CAqa"
+            target="_blank"
+            rel="noopener"
+            >Book Your Stay <span>↗</span></a
+          >
+          <a
+            class="rooms-outline-button"
+            href="https://wa.me/233244375432?text=Hello%20KO-SA%2C%20I%E2%80%99d%20like%20help%20choosing%20a%20room%20and%20checking%20availability."
+            target="_blank"
+            rel="noopener"
+            >Ask us on WhatsApp <span>↗</span></a
+          >
+          <ul>
+            <li>Best rate when you book direct</li>
+            <li>Free cancellation up to 72 hours before arrival</li>
+            <li>Welcome drink on arrival</li>
+            <li>24-hour front desk</li>
+          </ul>
+        </div>
+      </section>
+
+      <p class="rooms-rate-note">
+        US$ amounts are approximate and for guidance only. All payments are
+        taken in Ghana cedis (GHS). 1 US$ ≈ GHS 11.67 (2026-10-31). Rates by
+        Exchange Rate API.
+      </p>
+
+      <section class="rooms-goodnight">
+        <span class="eyebrow light"><span></span> GOODNIGHT FROM AMPENYI</span>
+        <h2>The tide is still coming in.<br /><em>Your room is still here.</em></h2>
+        <p>Come back whenever you are ready.</p>
+        <a class="rooms-button" href="index.html">Explore the resort <span>↗</span></a>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-main">
+        <div class="footer-brand">
+          <a class="brand footer-logo" href="index.html">
+            <img class="brand-logo" src="kosa_media/site/logo-cream.png" alt="KO-SA Beach Resort" width="384" height="141" loading="lazy" />
+          </a>
+          <p>
+            An eco-luxury beach sanctuary on Ghana’s Atlantic coast, where the
+            rhythm of the ocean meets the warmth of Akan hospitality.<br />
+            Beach Road No.1, Ampenyi, Elmina, Ghana
+          </p>
+          <div class="socials">
+            <a href="https://instagram.com/kosabeachresort" target="_blank" rel="noopener">IG</a>
+            <a href="https://facebook.com/share/1BByAxnkQg/?mibextid=wwXIfr" target="_blank" rel="noopener">FB</a>
+            <a href="https://tiktok.com/@kosa.beach.resort" target="_blank" rel="noopener">TT</a>
+          </div>
+        </div>
+        <div class="footer-column">
+          <b>EXPLORE</b>
+          <a href="rooms.html">Stay</a>
+          <a href="wellness.html">Wellness</a>
+          <a href="dining.html">Dine</a>
+          <a href="experiences.html">Experiences</a>
+          <a href="index.html#offers">Events &amp; Gatherings</a>
+          <a href="#book-direct">Plan Your Visit</a>
+        </div>
+        <div class="footer-column">
+          <b>DISCOVER</b>
+          <a href="experiences.html#first-time">First time in Ghana</a>
+          <a href="index.html#gallery">Gallery</a>
+          <a href="index.html#about">Journal</a>
+          <a href="index.html#about">About</a>
+          <a href="https://us2.cloudbeds.com/reservation/65CAqa" target="_blank" rel="noopener">Book your stay ↗</a>
+        </div>
+        <div class="footer-column footer-contact">
+          <b>CONNECT</b>
+          <a href="tel:+233244375432">+233 24 437 5432</a>
+          <a href="mailto:info@ko-sa.com">info@ko-sa.com</a>
+          <span>Beach Road No.1, Ampenyi, Elmina, Ghana</span>
+        </div>
+      </div>
+      <div class="rooms-footer-extra">
+        <div>
+          <span class="eyebrow light"><span></span> A NOTE FROM THE SHORE</span>
+          <h2>Stay in the feeling.</h2>
+          <p>Seasonal letters from the shore · No spam, only seasons.</p>
+          <a href="mailto:info@ko-sa.com?subject=Seasonal%20letters%20from%20the%20shore">Get in touch to join the list <span>↗</span></a>
+        </div>
+        <div>
+          <span class="eyebrow light"><span></span> LOVED BY GUESTS ON</span>
+          <p class="guest-review-sites">Google <span>·</span> Booking.com <span>·</span> TripAdvisor</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 KO-SA Beach Resort. All rights reserved · A property of Akwaaba Stays Hospitality Group</span>
+        <span>Made with care on the coast of Ghana</span>
+        <a href="#book-direct">Contact</a>
+      </div>
+    </footer>
+
+    <dialog class="room-details-dialog" aria-labelledby="room-dialog-title">
+      <button class="room-dialog-close" type="button" aria-label="Close room details">×</button>
+      <img class="room-dialog-image" src="" alt="" />
+      <div class="room-dialog-copy">
+        <span class="room-dialog-view"></span>
+        <h2 id="room-dialog-title"></h2>
+        <p class="room-dialog-description"></p>
+        <div class="room-dialog-specs"></div>
+        <a class="rooms-button room-dialog-book" href="https://us2.cloudbeds.com/reservation/65CAqa" target="_blank" rel="noopener">Book Now <span>↗</span></a>
+      </div>
+    </dialog>
+    <script src="rooms-page.js"></script>
+    <script src="footer-scroll.js"></script>
+  </body>
+</html>

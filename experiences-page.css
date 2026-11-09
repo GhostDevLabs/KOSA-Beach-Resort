@@ -1,0 +1,1196 @@
+.experiences-page {
+  --experience-green: #203b31;
+  --experience-olive: #74835f;
+  --experience-sand: #f1eee4;
+  --experience-paper: #faf9f5;
+  --experience-ink: #263d35;
+  --experience-radius: 26px;
+  background: var(--experience-paper);
+}
+
+.experiences-page .menu-toggle {
+  display: none;
+}
+
+.experiences-page .nav a[aria-current="page"] {
+  color: var(--experience-green);
+  font-weight: 700;
+}
+
+.experiences-page button,
+.experiences-page .experience-button {
+  border-radius: 999px;
+}
+
+.experiences-page button:focus-visible,
+.experiences-page a:focus-visible,
+.experiences-page input:focus-visible,
+.experiences-page select:focus-visible,
+.experiences-page textarea:focus-visible {
+  outline: 3px solid #9cad78;
+  outline-offset: 3px;
+}
+
+.experiences-hero {
+  min-height: min(760px, calc(100svh - 70px));
+  position: relative;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  width: calc(100% - 48px);
+  margin: 20px auto 0;
+  border-radius: 36px;
+  padding: 120px 11% 90px;
+  color: #fff;
+  background: #294536;
+}
+
+.experiences-hero > img,
+.experiences-hero-shade {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.experiences-hero > img {
+  object-fit: cover;
+  object-position: center 54%;
+}
+
+.experiences-hero-shade {
+  background:
+    linear-gradient(90deg, #10271de8 0%, #17372db3 48%, #17372d35 100%),
+    linear-gradient(0deg, #14251e5c, transparent 56%);
+}
+
+.experiences-hero-copy {
+  position: relative;
+  z-index: 1;
+  max-width: 720px;
+}
+
+.experiences-hero h1 {
+  margin: 20px 0 15px;
+  font: 500 clamp(62px, 8vw, 104px)/0.96 var(--serif);
+  letter-spacing: -0.035em;
+}
+
+.experiences-hero h1 em,
+.journey-planner h2 em,
+.experiences-goodnight h2 em {
+  color: #d7c3a3;
+  font-weight: 400;
+}
+
+.experiences-hero-copy > p {
+  max-width: 550px;
+  color: #e9eee7;
+  font: 400 clamp(18px, 2vw, 22px)/1.7 var(--serif);
+}
+
+.experiences-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 18px;
+  margin-top: 26px;
+}
+
+.experience-button {
+  min-height: 48px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 22px;
+  padding: 0 22px;
+  border: 1px solid #fff9;
+  background: #fff;
+  color: var(--experience-green);
+  font-size: 13px;
+  font-weight: 700;
+  transition: transform 0.2s, background 0.2s;
+}
+
+.experience-button:hover {
+  transform: translateY(-2px);
+  background: #f1e7d4;
+}
+
+.experience-button-dark {
+  border-color: var(--experience-green);
+  background: var(--experience-green);
+  color: #fff;
+}
+
+.experience-button-dark:hover {
+  background: #35594a;
+}
+
+.experience-text-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.experiences-hero-note {
+  position: absolute;
+  right: 6%;
+  bottom: 28px;
+  color: #fff;
+  font-size: 12px;
+  letter-spacing: 0.15em;
+}
+
+.first-time-section,
+.journeys-section,
+.stays-section,
+.into-ghana-section {
+  padding: 100px max(7%, calc((100% - 1180px) / 2));
+}
+
+.first-time-section,
+.stays-section {
+  background: var(--experience-sand);
+}
+
+.experience-section-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 50px;
+  margin-bottom: 36px;
+}
+
+.experience-section-heading h2 {
+  margin: 15px 0 0;
+  color: var(--experience-ink);
+  font: 500 clamp(43px, 5vw, 64px)/1.05 var(--serif);
+  letter-spacing: -0.025em;
+}
+
+.experience-section-heading h2 em {
+  color: var(--experience-olive);
+  font-weight: 400;
+}
+
+.experience-section-heading > p,
+.first-time-intro > p {
+  max-width: 390px;
+  margin: 0 0 5px;
+  color: #687267;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.first-time-intro {
+  width: min(390px, 100%);
+}
+
+.first-time-intro > p:first-child {
+  margin-bottom: 17px;
+}
+
+.checklist-progress {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  color: #425745;
+  font-size: 13px;
+}
+
+.checklist-progress b {
+  white-space: nowrap;
+}
+
+.checklist-progress-track {
+  height: 8px;
+  flex: 1;
+  overflow: hidden;
+  border-radius: 999px;
+  background: #dce1d4;
+}
+
+.checklist-progress-track > span {
+  display: block;
+  width: 0;
+  height: 100%;
+  border-radius: inherit;
+  background: #78935b;
+  transition: width 0.25s ease;
+}
+
+.checklist-reset {
+  margin-top: 12px;
+  padding: 8px 14px;
+  border: 1px solid #cbd4c3;
+  background: transparent;
+  color: #51624e;
+  font: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.checklist-status {
+  min-height: 20px;
+  margin: 6px 0 0;
+  color: #63715e;
+  font-size: 12px;
+}
+
+.checklist-groups {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 15px;
+}
+
+.checklist-group {
+  min-width: 0;
+  overflow: hidden;
+  padding: 21px 22px 15px;
+  border: 1px solid #e3e3d9;
+  border-radius: var(--experience-radius);
+  background: var(--experience-paper);
+  box-shadow: 0 10px 24px #263d3508;
+}
+
+.checklist-group-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.checklist-group h3 {
+  margin: 0;
+  color: var(--experience-ink);
+  font: 500 25px/1.2 var(--serif);
+}
+
+.checklist-group-count {
+  color: #77836d;
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.checklist-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 12px 0;
+  border-top: 1px solid #e8e8df;
+  color: #586458;
+  font-size: 13px;
+  line-height: 1.6;
+  cursor: pointer;
+}
+
+.checklist-item input {
+  width: 19px;
+  height: 19px;
+  flex: 0 0 19px;
+  margin: 1px 0 0;
+  accent-color: var(--experience-green);
+  cursor: pointer;
+}
+
+.checklist-item:has(input:checked) > span {
+  color: #889085;
+  text-decoration: line-through;
+  text-decoration-color: #9da795;
+}
+
+.travel-advice-note,
+.experiences-rate-note {
+  color: #7a8075;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.travel-advice-note {
+  margin: 21px 0 14px;
+}
+
+.experience-outline-link {
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  gap: 16px;
+  padding: 0 17px;
+  border: 1px solid #c9d2c2;
+  border-radius: 999px;
+  color: var(--experience-green);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.journeys-section {
+  background: var(--experience-paper);
+}
+
+.journey-cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.journey-card {
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid #e5e5dc;
+  border-radius: var(--experience-radius);
+  background: #fff;
+  box-shadow: 0 12px 30px #263d350b;
+}
+
+.journey-card > img {
+  display: block;
+  width: 100%;
+  height: 235px;
+  object-fit: cover;
+}
+
+.journey-card-copy {
+  padding: 22px 23px 24px;
+}
+
+.journey-card-copy > span {
+  color: #78866b;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+}
+
+.journey-card h3 {
+  margin: 10px 0 5px;
+  color: #263d35;
+  font: 500 28px/1.15 var(--serif);
+}
+
+.journey-card p {
+  min-height: 24px;
+  margin: 0 0 16px;
+  color: #697469;
+  font-size: 13px;
+}
+
+.journey-card-copy > a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 15px;
+  border: 1px solid #dfe2d8;
+  border-radius: 999px;
+  background: #f7f7f1;
+  color: var(--experience-green);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.journey-route {
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  gap: 28px 55px;
+  margin-top: 30px;
+  padding: 34px;
+  border: 1px solid #dfe3d8;
+  border-radius: 30px;
+  background: #f1f4ec;
+}
+
+.journey-route-intro h3 {
+  margin: 14px 0 10px;
+  color: #263d35;
+  font: 500 32px/1.15 var(--serif);
+}
+
+.journey-route-intro > p,
+.journey-pricing-note {
+  color: #657165;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.journey-route ol {
+  grid-column: 2;
+  grid-row: 1 / span 3;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid #d6ddd0;
+}
+
+.journey-route li {
+  display: flex;
+  gap: 15px;
+  padding: 15px 0;
+  border-bottom: 1px solid #d6ddd0;
+}
+
+.journey-route li > span {
+  flex: 0 0 30px;
+  color: #82916f;
+  font: 500 16px var(--serif);
+}
+
+.journey-route li p {
+  margin: 0;
+  color: #667166;
+  font-size: 13px;
+  line-height: 1.65;
+}
+
+.journey-route li b {
+  display: block;
+  margin-bottom: 3px;
+  color: #344a3c;
+  font-size: 14px;
+}
+
+.journey-route > .experience-button {
+  justify-self: start;
+}
+
+.journey-pricing-note {
+  margin: 0;
+}
+
+.stays-includes,
+.tour-includes {
+  max-width: 780px;
+  margin: -13px 0 27px;
+  color: #606e60;
+  font: 400 19px/1.6 var(--serif);
+}
+
+.stay-package-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.stay-package-card {
+  min-width: 0;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid #e0e1d7;
+  border-radius: var(--experience-radius);
+  background: var(--experience-paper);
+  box-shadow: 0 10px 26px #263d3509;
+}
+
+.stay-package-card > img {
+  display: block;
+  width: 100%;
+  height: 205px;
+  object-fit: cover;
+}
+
+.stay-package-copy {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 21px;
+}
+
+.stay-package-meta {
+  color: #74835f;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+}
+
+.stay-package-card h3 {
+  margin: 10px 0 7px;
+  color: #263d35;
+  font: 500 27px/1.15 var(--serif);
+}
+
+.stay-package-tagline {
+  margin: 0 0 12px;
+  color: #687267;
+  font: 400 17px/1.45 var(--serif);
+}
+
+.stay-package-features {
+  width: 100%;
+  margin: 0 0 16px;
+  padding: 0;
+  list-style: none;
+}
+
+.stay-package-features li {
+  position: relative;
+  padding: 8px 0 8px 19px;
+  border-top: 1px solid #e8e8df;
+  color: #647064;
+  font-size: 12px;
+  line-height: 1.55;
+}
+
+.stay-package-features li:before {
+  position: absolute;
+  top: 8px;
+  left: 0;
+  color: #85946f;
+  content: "✓";
+}
+
+.stay-package-price {
+  display: flex;
+  width: 100%;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 7px 10px;
+  margin-top: auto;
+  padding-top: 13px;
+  border-top: 1px solid #dfe2d8;
+}
+
+.stay-package-price strong {
+  color: #344a3c;
+  font: 500 25px/1.2 var(--serif);
+}
+
+.stay-package-price del {
+  color: #94998e;
+  font-size: 12px;
+}
+
+.stay-package-price > span {
+  color: #78836f;
+  font-size: 12px;
+}
+
+.stay-package-pricing-note {
+  width: 100%;
+  margin: 8px 0 0;
+  color: #70796f;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.stay-package-enquire {
+  width: 100%;
+  min-height: 43px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 16px;
+  padding: 0 16px;
+  border: 1px solid #d8dfd1;
+  border-radius: 999px;
+  background: #f0f4eb;
+  color: var(--experience-green);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.into-ghana-section {
+  background: var(--experience-paper);
+}
+
+.into-ghana-section .tour-includes {
+  margin-top: -12px;
+}
+
+.community-experiences {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.community-experiences article {
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+  padding: 22px;
+  border: 1px solid #e1e4da;
+  border-radius: var(--experience-radius);
+  background: #f4f6f0;
+}
+
+.community-free {
+  flex: 0 0 auto;
+  padding: 7px 11px;
+  border-radius: 999px;
+  background: #e3eddb;
+  color: #4b6842;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+.community-experiences h3 {
+  margin: 0 0 6px;
+  color: #344a3c;
+  font: 500 23px/1.2 var(--serif);
+}
+
+.community-experiences p {
+  margin: 0;
+  color: #687267;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.group-discounts {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 13px;
+  margin: 18px 0;
+}
+
+.group-discounts article {
+  display: flex;
+  align-items: baseline;
+  gap: 14px;
+  padding: 17px 19px;
+  border: 1px solid #e6e2d7;
+  border-radius: 20px;
+  background: #f7f4ed;
+}
+
+.group-discounts b {
+  flex: 0 0 auto;
+  color: #6d8059;
+  font: 500 20px/1.2 var(--serif);
+}
+
+.group-discounts span {
+  color: #687267;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.tour-table-wrap {
+  overflow-x: auto;
+  border: 1px solid #e2e3da;
+  border-radius: 24px;
+  background: #fff;
+  box-shadow: 0 12px 30px #263d3509;
+}
+
+.tour-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.tour-table th,
+.tour-table td {
+  padding: 15px 16px;
+  border-bottom: 1px solid #e8e8e0;
+  vertical-align: middle;
+}
+
+.tour-table th {
+  background: #f1f4ec;
+  color: #62735a;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.tour-table td {
+  color: #687267;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.tour-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.tour-table td:first-child {
+  min-width: 190px;
+  color: #344a3c;
+  font-weight: 700;
+}
+
+.tour-table td:nth-child(2) {
+  min-width: 180px;
+}
+
+.tour-table td:nth-child(3),
+.tour-table td:nth-child(4) {
+  color: #344a3c;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.tour-book-link {
+  min-height: 36px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 0 13px;
+  border: 1px solid #d8dfd1;
+  border-radius: 999px;
+  background: #f0f4eb;
+  color: var(--experience-green);
+  font-size: 11px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.journey-planner {
+  display: grid;
+  grid-template-columns: 1fr 0.9fr;
+  gap: 55px;
+  align-items: center;
+  margin: 0 24px;
+  padding: 75px max(8%, calc((100% - 1080px) / 2));
+  border-radius: 36px;
+  background: var(--experience-green);
+  color: #fff;
+}
+
+.journey-planner h2 {
+  margin: 17px 0 12px;
+  font: 500 clamp(47px, 5vw, 67px)/1.04 var(--serif);
+  letter-spacing: -0.025em;
+}
+
+.journey-planner-copy > p {
+  max-width: 490px;
+  color: #d8e0d6;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.planner-contact a {
+  color: #f3dfc5;
+  font-weight: 700;
+}
+
+.journey-planner-form {
+  display: grid;
+  gap: 13px;
+  padding: 25px;
+  border: 1px solid #ffffff36;
+  border-radius: var(--experience-radius);
+  background: #ffffff0d;
+}
+
+.journey-planner-form h3 {
+  margin: 0 0 4px;
+  color: #fff;
+  font: 500 28px/1.2 var(--serif);
+}
+
+.journey-planner-form label {
+  display: grid;
+  gap: 7px;
+  color: #e8eee6;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.journey-planner-form input,
+.journey-planner-form select,
+.journey-planner-form textarea {
+  width: 100%;
+  min-height: 43px;
+  padding: 10px 13px;
+  border: 1px solid #ffffff50;
+  border-radius: 13px;
+  background: #fff;
+  color: #263d35;
+  font: inherit;
+  font-size: 13px;
+}
+
+.journey-planner-form textarea {
+  resize: vertical;
+}
+
+.journey-planner-form button {
+  min-height: 46px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 0 17px;
+  border: 0;
+  background: #fff;
+  color: var(--experience-green);
+  font: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.journey-planner-form > small {
+  color: #d1d9d0;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.experiences-rate-note {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 25px 24px;
+}
+
+.experiences-goodnight {
+  margin: 0 24px;
+  padding: 78px 24px;
+  border-radius: 36px 36px 0 0;
+  background: #172f27;
+  color: #fff;
+  text-align: center;
+}
+
+.experiences-goodnight h2 {
+  margin: 20px 0 10px;
+  font: 500 clamp(38px, 5vw, 58px)/1.1 var(--serif);
+}
+
+.experiences-goodnight > p {
+  color: #d1d9d0;
+  font-size: 14px;
+}
+
+.experiences-goodnight .experience-button {
+  margin-top: 14px;
+}
+
+.experiences-footer-extra {
+  max-width: 1200px;
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 35px;
+  margin: 0 auto;
+  padding: 28px 0 34px;
+  border-top: 1px solid #ffffff35;
+}
+
+.experiences-footer-extra h2 {
+  margin: 10px 0 5px;
+  color: #fff;
+  font: 500 30px/1.2 var(--serif);
+}
+
+.experiences-footer-extra p {
+  margin: 0 0 10px;
+  color: #d1d8cc;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.experiences-footer-extra a {
+  color: #e4c6a5;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.guest-review-sites {
+  margin-top: 13px !important;
+  color: #fff !important;
+  font: 500 20px/1.5 var(--serif) !important;
+}
+
+.guest-review-sites span {
+  color: #d7c3a3;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  clip-path: inset(50%);
+}
+
+@media (max-width: 1000px) {
+  .stay-package-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .tour-table {
+    min-width: 760px;
+  }
+}
+
+@media (max-width: 760px) {
+  .experiences-page .header {
+    gap: 10px;
+    overflow: visible;
+  }
+
+  .experiences-page .header .brand-logo {
+    width: clamp(84px, 28vw, 110px);
+  }
+
+  .experiences-page .menu-toggle {
+    order: 3;
+    flex: 0 0 38px;
+    width: 38px;
+    height: 38px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    border: 1px solid #dfe1d7;
+    background: #f4f3ec;
+    cursor: pointer;
+  }
+
+  .experiences-page .menu-toggle span {
+    width: 16px;
+    height: 1px;
+    background: var(--experience-green);
+  }
+
+  .experiences-page .nav {
+    display: none;
+    position: absolute;
+    top: 65px;
+    left: 0;
+    right: 0;
+    width: 100%;
+    height: auto;
+    flex: none;
+    align-items: stretch;
+    gap: 0;
+    padding: 12px 20px 20px;
+    border-radius: 0 0 24px 24px;
+    background: var(--experience-paper);
+    box-shadow: 0 12px 25px #172c1e15;
+    flex-direction: column;
+  }
+
+  .experiences-page .nav.open {
+    display: flex;
+  }
+
+  .experiences-page .nav a {
+    padding: 12px 2px;
+    border-bottom: 1px solid #e4e6dc;
+    font-size: 12px;
+  }
+
+  .experiences-page .nav a:after {
+    display: none;
+  }
+
+  .experiences-page .book-button {
+    height: 36px;
+    padding: 0 11px;
+    gap: 8px;
+    font-size: 10px;
+  }
+
+  .experiences-hero {
+    min-height: 660px;
+    width: calc(100% - 28px);
+    border-radius: 28px;
+    padding: 105px 25px 85px;
+  }
+
+  .experiences-hero-shade {
+    background:
+      linear-gradient(90deg, #10271de8 0%, #17372da1 66%, #17372d38 100%),
+      linear-gradient(0deg, #14251e62, transparent 56%);
+  }
+
+  .experiences-hero h1 {
+    font-size: clamp(58px, 15vw, 82px);
+  }
+
+  .experiences-hero-note {
+    right: 20px;
+    bottom: 22px;
+    font-size: 10px;
+  }
+
+  .first-time-section,
+  .journeys-section,
+  .stays-section,
+  .into-ghana-section {
+    padding: 72px 22px;
+  }
+
+  .experience-section-heading {
+    display: block;
+    margin-bottom: 27px;
+  }
+
+  .experience-section-heading h2 {
+    font-size: 46px;
+  }
+
+  .experience-section-heading > p,
+  .first-time-intro {
+    margin-top: 15px;
+  }
+
+  .checklist-groups {
+    grid-template-columns: 1fr;
+  }
+
+  .journey-cards,
+  .stay-package-grid,
+  .community-experiences {
+    grid-template-columns: 1fr;
+  }
+
+  .journey-card > img {
+    height: 250px;
+  }
+
+  .journey-route {
+    grid-template-columns: 1fr;
+    gap: 22px;
+    padding: 23px;
+    border-radius: 25px;
+  }
+
+  .journey-route ol {
+    grid-column: 1;
+    grid-row: auto;
+  }
+
+  .journey-route-intro h3 {
+    font-size: 29px;
+  }
+
+  .stays-includes,
+  .tour-includes {
+    margin-top: -4px;
+    font-size: 17px;
+  }
+
+  .stay-package-card > img {
+    height: 240px;
+  }
+
+  .group-discounts {
+    grid-template-columns: 1fr;
+  }
+
+  .group-discounts article {
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .tour-table-wrap {
+    overflow: visible;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    box-shadow: none;
+  }
+
+  .tour-table {
+    display: block;
+    min-width: 0;
+    width: 100%;
+  }
+
+  .tour-table thead {
+    display: none;
+  }
+
+  .tour-table tbody {
+    display: grid;
+    gap: 12px;
+  }
+
+  .tour-table tbody tr {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px 12px;
+    padding: 16px;
+    border: 1px solid #e2e3da;
+    border-radius: 22px;
+    background: #fff;
+    box-shadow: 0 8px 22px #263d3508;
+  }
+
+  .tour-table td,
+  .tour-table td:first-child,
+  .tour-table td:nth-child(2) {
+    min-width: 0;
+    padding: 0;
+    border: 0;
+    white-space: normal;
+  }
+
+  .tour-table td:first-child,
+  .tour-table td:nth-child(2),
+  .tour-table td:last-child {
+    grid-column: 1 / -1;
+  }
+
+  .tour-table td:first-child {
+    font-size: 14px;
+  }
+
+  .tour-table td:nth-child(2) {
+    color: #70796f;
+    font-size: 12px;
+  }
+
+  .tour-table td:nth-child(3),
+  .tour-table td:nth-child(4) {
+    font-size: 12px;
+  }
+
+  .tour-book-link {
+    width: 100%;
+    min-height: 40px;
+  }
+
+  .journey-planner {
+    grid-template-columns: 1fr;
+    gap: 26px;
+    margin: 0 14px;
+    padding: 60px 22px;
+    border-radius: 28px;
+  }
+
+  .journey-planner h2 {
+    font-size: 50px;
+  }
+
+  .journey-planner-form {
+    padding: 19px;
+    border-radius: 23px;
+  }
+
+  .experiences-rate-note {
+    padding: 20px 22px;
+  }
+
+  .experiences-goodnight {
+    margin: 0 14px;
+    padding: 65px 18px;
+    border-radius: 28px 28px 0 0;
+  }
+
+  .experiences-goodnight h2 {
+    font-size: 40px;
+  }
+
+  .experiences-footer-extra {
+    grid-template-columns: 1fr;
+    gap: 25px;
+    padding: 24px 0;
+  }
+}

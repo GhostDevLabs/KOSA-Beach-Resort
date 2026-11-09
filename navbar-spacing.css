@@ -1,0 +1,66 @@
+/* Inset, rounded navigation that matches the booking CTA. */
+body > header {
+  position: fixed;
+  z-index: 1000;
+  top: 1.5rem;
+  left: 0;
+  right: 0;
+  width: min(88%, 1120px);
+  margin: 0 auto;
+  transform: none;
+  border-radius: 999px;
+  overflow: clip;
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  -webkit-backdrop-filter: blur(18px);
+  backdrop-filter: blur(18px);
+}
+
+body > header a {
+  font-size: 1.1rem;
+}
+
+/* Make supporting copy comfortable to read across the resort site. */
+small,
+figcaption,
+label,
+.eyebrow,
+.kicker,
+.caption,
+.card-meta,
+.room-card p,
+.activity-card p {
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+label {
+  font-size: 1rem;
+}
+
+@media (max-width: 640px) {
+  body > header {
+    top: 1rem;
+    width: calc(100% - 1.5rem);
+    border-radius: 2rem;
+  }
+
+  body > header a {
+    font-size: 1.05rem;
+  }
+
+  .header .brand-logo {
+    width: clamp(84px, 28vw, 110px);
+  }
+}
+
+@media (max-width: 760px) {
+  .header {
+    gap: 10px;
+    overflow: visible;
+  }
+
+  .header .menu-toggle {
+    flex: 0 0 31px;
+  }
+}
