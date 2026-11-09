@@ -1,16 +1,16 @@
-# Beach Web
+# KOSA Beach Resort
 
-A beach resort website built as a personal learning project, inspired by
+A Beach Resort website built as a personal learning project, inspired by
 [KO-SA Beach Resort](https://ko-sa.com/) in Elmina, Ghana.
 
 > **Unofficial demo.** This is an independent student project. It is not the
 > official website of KO-SA Beach Resort and is not affiliated with the resort.
 
-**Live demo:** https://BeachWeb.vercel.app
+**Live demo:** https://KOSA-Beach-Resort.netlify.app
 
 ## About
 
-Welcome to our beach resort, a peaceful escape on the Ghanaian coast where
+Welcome to our KO-SA Beach Resort, a peaceful escape on the Ghanaian coast where
 golden sand, ocean breeze and warm hospitality come together. Whether you're
 planning a weekend getaway, a family holiday or a special event, we offer a
 relaxing place to unwind by the sea.
